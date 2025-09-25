@@ -1,0 +1,1 @@
+This is a UI task to be done on gitea UI, just follow the mention steps and comoplete the task.
